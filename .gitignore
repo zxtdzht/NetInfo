@@ -1,0 +1,27 @@
+# IDE / editor
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build intermediates
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.tmp
+*.bak
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Test / coverage output
+TestResults/
+coverage/
